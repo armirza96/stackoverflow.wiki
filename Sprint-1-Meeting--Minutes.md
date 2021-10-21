@@ -41,7 +41,7 @@ ________________________________________
 
 ## 
 ***
-Other: 
+## Other: 
 •	No other formal meetings until the start of Sprint
 
 ***
