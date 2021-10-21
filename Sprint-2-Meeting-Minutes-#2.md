@@ -29,6 +29,9 @@ ________________________________________
 
 •	Remaining tasks such as linking database is being split into smaller tasks for Sprint 3 and issues are being assigned to project members
 
+•	Project wiki is being updated for Sprint 2. Meeting minutes will be added.
+
+
 ## Questions/Comments: 
 •	**Comment:** Bootstrap will be used to standardize all CSS code and will be one of the main focuses of future sprints
 
