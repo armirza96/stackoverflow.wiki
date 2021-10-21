@@ -29,7 +29,7 @@ ________________________________________
 
 •	Remaining tasks such as linking database is being split into smaller tasks for Sprint 3 and issues are being assigned to project members
 
-•	Project wiki is being updated for Sprint 2. Meeting minutes will be added.
+•	Project wiki is being updated for Sprint 2. Meeting minutes will be added before the deadline
 
 
 ## Questions/Comments: 
