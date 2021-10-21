@@ -21,35 +21,23 @@ ________________________________________
 
 •       Formally discuss the progress of tasks and finalize deliverables for Sprint 2
 ## Updates:
-•       Edit profile page work underway, should be completed and populated with data from database by tomorrow
+•       Question page upvote feature now working. Pull requests will be made to update the main branch with new code
 
-•	Back-end for Login and Sign-up pages are done and working. Overall back-end PHP for the website is mostly done. Awaiting on finalization of front-end to link it to the remaining pages
+•	Sign up page layout has been fixed using bootstrap and pull request has been made
 
-•	Question page front-end mainly done. Used consolidated CSS code, added footer to page. Waiting to get the proper font to match answer page
+•	All of the Issues for Sprint 2 are being closed and finalized
 
-•	Answer page is up and running. Answers can be created as well as upvoted or downvoted. The Questions' upvote feature is currently not functional but being worked upon
-
-•	Sign up page front-end has been cleaned up and the readability of the code has been improved using bootstrap
+•	Remaining tasks such as linking database is being split into smaller tasks for Sprint 3 and issues are being assigned to project members
 
 ## Questions/Comments: 
-•	**Comment:** Some of the remaining tasks for Sprint 3 are rather large and will be divided into smaller more manageable tasks
-
-•	**Question:** Should the Question page's sidebar be kept since other pages don’t, have it? 
-
-        Answer: Sidebar is not needed and should be removed
-
-•	**Suggestion:** Consolidate the remaining CSS code used repeatedly across the different pages of the website into one file to clean up the code and allow for modifications to be easily implemented across the whole website
-
-•	**Suggestion:** Question page footer should be modified to have the same layout as the rest of the website
-
-•	**Suggestion:** Header should be collapsible since it covers the rest of the page when the window is resized
+•	**Comment:** Bootstrap will be used to standardize all CSS code and will be one of the main focuses of future sprints
 
 ## Notes:
-•	Very good progress has been made up to this point and we expect to have all necessary deliverables committed to the main branch before the Sprint 2 deadline
+•	All the objectives laid out for Sprint 2 have been achieved and the last commits will be made before the 11:59 pm deadline
 
 ## 
 ***
 ## Other: 
-•       Another meeting will be arranged on October 20th at 6pm, to review the changes talked about during this meeting and finalize the files for submission
+•       No other formal meetings are planned until the start of Sprint 3
 
 ***
