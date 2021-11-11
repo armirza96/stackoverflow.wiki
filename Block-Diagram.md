@@ -1,1 +1,1 @@
-It can be found here: https://imgur.com/a/HxXshKL
+![](https://github.com/foxdye96/stackoverflow/blob/main/block%20diagram.png)
