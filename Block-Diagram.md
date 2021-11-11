@@ -1,3 +1,1 @@
-It can be found here:
-
-![Block Diagram](https://imgur.com/a/HxXshKL)
+It can be found here: https://imgur.com/a/HxXshKL
