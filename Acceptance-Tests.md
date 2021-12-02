@@ -55,4 +55,8 @@
 **User Story 3.4** – As a user, I want the main page implemented so I can explore the current questions. It should list the questions, show how many answers a question has, show if any answers have been accepted as the best answer.
 1. User navigates to the front page by clicking on the logo link on the navigation bar.
 2. The page displays all questions along with the number of answers for each.
-3. The page also indicates if a “best answer” has been chosen for each question. 
+3. The page also indicates if a “best answer” has been chosen for each question.
+
+**User Story 4** - As a user, I want to be able to search for questions on the website by using keywords and tags.
+1. User enters a keyword or tag in the search bar of the navigation bar.
+2. User is redirected to a page with all questions relating to the keyword or tag.
